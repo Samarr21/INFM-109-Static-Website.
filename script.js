@@ -7,6 +7,7 @@ const messageElement = document.getElementById('message');
 const courses = [
     "INFM 109",
     "SDEV 120"
+    "COMP 111"
 ];
 
 // Click event handler
